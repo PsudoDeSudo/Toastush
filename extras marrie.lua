@@ -38,7 +38,7 @@ XML([=[
    regexp="y"
    sequence="80"
 <send>
-mplay("miriani\activity\PlanetaryMining\TunnleRat.wav")
+mplay("miriani\activity\PlanetaryMining\TunnleRat")
   <send/>
   </trigger>
 
